@@ -1,0 +1,45 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Customers
+# @name Customers_GET
+GET {{server}}/main/Customers
+Authorization: Basic {{username}}:{{password}}
+
+
+### Customers
+# @name Customers_POST
+POST {{server}}/main/Customers
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "name": "Carlos",
+  "age": 59
+}
+
+
+### Customers
+# @name Customers_PATCH
+PATCH {{server}}/main/Customers/9556468e-f833-4eae-b6ff-8ca79a539e74
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "9556468e-f833-4eae-b6ff-8ca79a539e74",
+  "name": "name-9556468",
+  "age": 5,
+  "createdAt": "2018-12-26T00:00:00.000Z",
+  "createdBy": "createdBy.5ottg@example.com",
+  "modifiedAt": "2001-09-18T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.5ottg@example.net"
+}
+
+
+### Customers
+# @name Customers_DELETE
+DELETE {{server}}/main/Customers/9556468e-f833-4eae-b6ff-8ca79a539e74
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

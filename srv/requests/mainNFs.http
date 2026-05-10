@@ -1,0 +1,38 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### NFs
+# @name NFs_GET
+GET {{server}}/main/NFs
+Authorization: Basic {{username}}:{{password}}
+
+
+### NFs
+# @name NFs_POST
+POST {{server}}/main/NFs
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "id": "NFs-11068929"
+}
+
+
+### NFs
+# @name NFs_PATCH
+PATCH {{server}}/main/NFs/NFs-11068929
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "id": "NFs-11068929"
+}
+
+
+### NFs
+# @name NFs_DELETE
+DELETE {{server}}/main/NFs/NFs-11068929
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

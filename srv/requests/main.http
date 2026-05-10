@@ -1,0 +1,8 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+### Customers
+# @name Customers_GET
+GET {{server}}/main/Customers?$expand=orders($expand=nf)
+Authorization: Basic {{username}}:{{password}}

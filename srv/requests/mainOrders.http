@@ -1,0 +1,44 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Orders
+# @name Orders_GET
+GET {{server}}/main/Orders
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_POST
+POST {{server}}/main/Orders
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "amount": 57.71,
+  "customer_ID": "32bbae37-2515-4da2-9492-cde91e836bf6"
+}
+
+
+### Orders
+# @name Orders_PATCH
+PATCH {{server}}/main/Orders/18333169-a7c8-4653-829b-407154425918
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "18333169-a7c8-4653-829b-407154425918",
+  "amount": 57.71,
+  "createdAt": "2023-04-13T00:00:00.000Z",
+  "createdBy": "createdBy.13alg@example.net",
+  "modifiedAt": "2013-01-19T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.13alg@example.com"
+}
+
+
+### Orders
+# @name Orders_DELETE
+DELETE {{server}}/main/Orders/18333169-a7c8-4653-829b-407154425918
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
